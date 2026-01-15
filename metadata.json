@@ -1,0 +1,9 @@
+{
+  "name": "Dolor Tech Enterprise",
+  "description": "Enterprise-grade ecommerce system for electronics and energy solutions with integrated AI Voice Agent, Chatbot, and CMS.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ]
+}
